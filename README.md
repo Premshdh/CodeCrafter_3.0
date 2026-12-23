@@ -1,7 +1,5 @@
 Web Url: [http://codecrafter.sourishkanna.me](http://codecrafter.sourishkanna.me)
 
-<img width="1898" height="2521" alt="Untitled-2026-03-28-1912" src="https://github.com/user-attachments/assets/3891f254-2c41-4591-b0ac-18f665070d17" />
-
 # Learning Gap Analyzer for Engineering Students
 
 This project helps engineering students answer **“What should I revise first?”** It uses short quizzes and links between subjects to help students identify gaps in their knowledge and choose what to practise next.
@@ -31,3 +29,5 @@ Without that guidance, students can spend hours repeating the same exercises whi
 A student who struggles with Analysis of Algorithms can take the linked Data Structures quiz to check their understanding of trees, graphs, and queues.
 
 If they also struggle to implement a queue, they can revisit arrays and pointers in C Programming. They can then retry the Data Structures quiz before returning to graph traversal.
+
+<img width="1898" height="2521" alt="Untitled-2026-03-28-1912" src="https://github.com/user-attachments/assets/3891f254-2c41-4591-b0ac-18f665070d17" />
